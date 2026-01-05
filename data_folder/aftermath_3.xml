@@ -1,0 +1,47 @@
+<RecipeCollection id="RC-003">
+    <Authors>
+        <Author>Emily Rose</Author>
+        <Author>Daniel Craig</Author>
+    </Authors>
+    <Revisions>
+        <Revision>
+            <Date>2025-07-20</Date>
+            <Number>1.0</Number>
+        </Revision>
+        <Revision>
+            <Date>2025-08-01</Date>
+            <Number>1.1</Number>
+        </Revision>
+        <Revision>
+            <Date>2025-08-04</Date>
+            <Number>1.2</Number>
+        </Revision>
+    </Revisions>
+    <Recipe id="R-003-A">
+        <Title>Vegetable Stir Fry</Title>
+        <Step>Chop all vegetables</Step>
+        <StepVerification>Vegetables chopped uniformly</StepVerification>
+        <Step>Stir-fry with oil and sauce</Step>
+        <StepVerification>Stir-fried on high heat, no burning</StepVerification>
+        <Step>Serve over rice</Step>
+        <StepVerification>Plated attractively with portioned rice</StepVerification>
+    </Recipe>
+    <Recipe id="R-003-B">
+        <Title>Tomato Soup</Title>
+        <Step>Cook tomatoes with onion</Step>
+        <StepVerification>Ingredients softened and fragrant</StepVerification>
+        <Step>Blend until smooth</Step>
+        <StepVerification>Texture smooth without chunks</StepVerification>
+        <Step>Simmer and season</Step>
+        <StepVerification>Salt level confirmed with taste test</StepVerification>
+    </Recipe>
+    <Recipe id="R-003-C">
+        <Title>Avocado Toast</Title>
+        <Step>Toast the bread</Step>
+        <StepVerification>Toast browned evenly</StepVerification>
+        <Step>Mash avocado and spread</Step>
+        <StepVerification>Avocado spread smoothly</StepVerification>
+        <Step>Sprinkle with salt and pepper</Step>
+        <StepVerification>Even seasoning applied</StepVerification>
+    </Recipe>
+</RecipeCollection>

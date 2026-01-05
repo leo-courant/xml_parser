@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<RecipeCollection>
+  <Author/>
+  <Cuisine/>
+  <Difficulty/>
+  <PreparationTime unit=""/>
+  <Recipe>
+    <Calories/>
+    <DietaryRestrictions/>
+    <EstimatedTime unit=""/>
+    <Ingredients>
+      <Ingredient/>
+    </Ingredients>
+    <Notes/>
+    <Servings/>
+    <Step/>
+    <Tags>
+      <Tag/>
+    </Tags>
+    <Title/>
+  </Recipe>
+  <RecipesCount/>
+  <SuiteName/>
+</RecipeCollection>

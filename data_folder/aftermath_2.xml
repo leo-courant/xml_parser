@@ -1,0 +1,42 @@
+<RecipeCollection id="RC-002">
+    <Authors>
+        <Author>Alice Grey</Author>
+    </Authors>
+    <Revisions>
+        <Revision>
+            <Date>2025-07-28</Date>
+            <Number>0.9</Number>
+        </Revision>
+        <Revision>
+            <Date>2025-08-02</Date>
+            <Number>1.0</Number>
+        </Revision>
+    </Revisions>
+    <Recipe id="R-002-A">
+        <Title>Spaghetti Bolognese</Title>
+        <Step>Brown the mince</Step>
+        <StepVerification>Mince browned thoroughly without burning</StepVerification>
+        <Step>Add tomato sauce</Step>
+        <StepVerification>Sauce fully incorporated</StepVerification>
+        <Step>Simmer for 30 minutes</Step>
+        <StepVerification>Simmer time and consistency verified</StepVerification>
+    </Recipe>
+    <Recipe id="R-002-B">
+        <Title>Grilled Cheese Sandwich</Title>
+        <Step>Butter the bread</Step>
+        <StepVerification>Even layer of butter on both slices</StepVerification>
+        <Step>Place cheese between slices</Step>
+        <StepVerification>Cheese centered and aligned</StepVerification>
+        <Step>Grill until crispy</Step>
+        <StepVerification>Grilled until golden brown on both sides</StepVerification>
+    </Recipe>
+    <Recipe id="R-002-C">
+        <Title>Mashed Potatoes</Title>
+        <Step>Boil potatoes</Step>
+        <StepVerification>Potatoes soft throughout</StepVerification>
+        <Step>Mash with butter and milk</Step>
+        <StepVerification>Smooth, creamy texture achieved</StepVerification>
+        <Step>Season and serve</Step>
+        <StepVerification>Salt and pepper applied correctly</StepVerification>
+    </Recipe>
+</RecipeCollection>

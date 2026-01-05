@@ -1,0 +1,43 @@
+<RecipeCollection id="RC-001">
+    <Authors>
+        <Author>Jane Doe</Author>
+        <Author>John Smith</Author>
+    </Authors>
+    <Revisions>
+        <Revision>
+            <Date>2025-08-01</Date>
+            <Number>1.0</Number>
+        </Revision>
+        <Revision>
+            <Date>2025-08-03</Date>
+            <Number>1.1</Number>
+        </Revision>
+    </Revisions>
+    <Recipe id="R-001-A">
+        <Title>Classic Pancakes</Title>
+        <Step>Mix dry ingredients</Step>
+        <StepVerification>Dry ingredients confirmed mixed evenly</StepVerification>
+        <Step>Add wet ingredients and stir</Step>
+        <StepVerification>Batter reached correct consistency</StepVerification>
+        <Step>Cook on skillet until golden</Step>
+        <StepVerification>Golden brown achieved on both sides</StepVerification>
+    </Recipe>
+    <Recipe id="R-001-B">
+        <Title>Simple Omelette</Title>
+        <Step>Crack and whisk eggs</Step>
+        <StepVerification>Eggs whisked with no shell pieces</StepVerification>
+        <Step>Pour into pan with butter</Step>
+        <StepVerification>Mixture spread evenly in pan</StepVerification>
+        <Step>Fold and serve</Step>
+        <StepVerification>Omelette folded cleanly</StepVerification>
+    </Recipe>
+    <Recipe id="R-001-C">
+        <Title>Fruit Salad</Title>
+        <Step>Chop selected fruits</Step>
+        <StepVerification>Fruits chopped to bite-sized pieces</StepVerification>
+        <Step>Mix in large bowl</Step>
+        <StepVerification>Fruits mixed without damage</StepVerification>
+        <Step>Drizzle with lemon juice</Step>
+        <StepVerification>Even distribution of lemon juice</StepVerification>
+    </Recipe>
+</RecipeCollection>

@@ -1,0 +1,38 @@
+<RecipeCollection id="RC-003">
+    <Authors>
+        <Author>Emily Rose</Author>
+        <Author>Daniel Craig</Author>
+    </Authors>
+    <Revisions>
+        <Revision>
+            <Date>2025-07-20</Date>
+            <Number>1.0</Number>
+        </Revision>
+        <Revision>
+            <Date>2025-08-01</Date>
+            <Number>1.1</Number>
+        </Revision>
+        <Revision>
+            <Date>2025-08-04</Date>
+            <Number>1.2</Number>
+        </Revision>
+    </Revisions>
+    <Recipe id="R-003-A">
+        <Title>Vegetable Stir Fry</Title>
+        <Step>Chop all vegetables</Step>
+        <Step>Stir-fry with oil and sauce</Step>
+        <Step>Serve over rice</Step>
+    </Recipe>
+    <Recipe id="R-003-B">
+        <Title>Tomato Soup</Title>
+        <Step>Cook tomatoes with onion</Step>
+        <Step>Blend until smooth</Step>
+        <Step>Simmer and season</Step>
+    </Recipe>
+    <Recipe id="R-003-C">
+        <Title>Avocado Toast</Title>
+        <Step>Toast the bread</Step>
+        <Step>Mash avocado and spread</Step>
+        <Step>Sprinkle with salt and pepper</Step>
+    </Recipe>
+</RecipeCollection>
